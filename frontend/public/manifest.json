@@ -1,0 +1,34 @@
+{
+  "id": "/",
+  "short_name": "GhorerBazar",
+  "name": "GhorerBazar - ঘরের বাজার",
+  "description": "Fresh groceries delivered to your door in Bangladesh",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#16a34a",
+  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "categories": ["shopping", "food"],
+  "lang": "en",
+  "icons": [
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "logo512-maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}
